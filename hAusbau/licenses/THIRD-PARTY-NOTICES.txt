@@ -2857,6 +2857,7 @@ express Statement of Purpose.
   wood.boards-white: White Planks Clean – Poly Haven, by Rob Tuytel – https://polyhaven.com/a/white_planks_clean
   wood.oak-staves: Oak Wood Planks – Poly Haven, by Dimitrios Savva – https://polyhaven.com/a/oak_wood_planks
   wood.mahogany: Wood Table 001 – Poly Haven, by Dimitrios Savva, Rico Cilliers – https://polyhaven.com/a/wood_table_001
+  wood.oak-antique: Old Wooden Floor 03 – Poly Haven, by Charlotte Baglioni, Jenelle van Heerden – https://polyhaven.com/a/old_wooden_floor_03
   stone.marble-white: Marble 001 – ambientCG, by Lennart Demes – https://ambientcg.com/a/Marble001
   stone.marble-dark: Marble 016 – ambientCG, by Lennart Demes – https://ambientcg.com/a/Marble016
   stone.granite-light: Granite 002 A – ambientCG, by Lennart Demes – https://ambientcg.com/a/Granite002A
