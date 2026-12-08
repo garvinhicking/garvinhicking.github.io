@@ -1,0 +1,13 @@
+==============================================================================
+Material library – Oak floor "Champlain" (private photo) – Private photo – placeholder, to be replaced before a final product
+(no public page)
+==============================================================================
+
+--- tools/materials/materials.json – floor.oak-champlain
+
+floor.oak-champlain: Oak floor "Champlain" (private photo) – docs/boden.jpg, by Project owner
+
+A private photo of the project owner's own floor, taken for this app. It is a placeholder:
+it stands in for a licensed texture during development and is to be replaced before a
+final product. It is not public domain and not licensed to anyone else; all rights
+remain with the project owner. It ships only as the material library picture named above.

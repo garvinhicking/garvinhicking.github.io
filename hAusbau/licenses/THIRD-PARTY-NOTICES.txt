@@ -5,7 +5,8 @@ the others are compiled into hausbau.wasm (WebAssembly). Below are their complet
 and notice texts. The iOS/iPadOS and macOS apps contain no third-party software.
 
 All apps (web, iOS/iPadOS, macOS) contain the material library's texture sets; they are in
-the public domain (CC0 1.0) and listed with their authors at the end.
+the public domain (CC0 1.0) and listed with their authors at the end – except the private
+floor photo, a placeholder under its own notice (last section).
 
 
 ==============================================================================
@@ -2858,6 +2859,7 @@ express Statement of Purpose.
   wood.oak-staves: Oak Wood Planks – Poly Haven, by Dimitrios Savva – https://polyhaven.com/a/oak_wood_planks
   wood.mahogany: Wood Table 001 – Poly Haven, by Dimitrios Savva, Rico Cilliers – https://polyhaven.com/a/wood_table_001
   wood.oak-antique: Old Wooden Floor 03 – Poly Haven, by Charlotte Baglioni, Jenelle van Heerden – https://polyhaven.com/a/old_wooden_floor_03
+  wood.oak-light: Old Wooden Floor 03 (derived) – Poly Haven, by Charlotte Baglioni, Jenelle van Heerden – https://polyhaven.com/a/old_wooden_floor_03
   stone.marble-white: Marble 001 – ambientCG, by Lennart Demes – https://ambientcg.com/a/Marble001
   stone.marble-dark: Marble 016 – ambientCG, by Lennart Demes – https://ambientcg.com/a/Marble016
   stone.granite-light: Granite 002 A – ambientCG, by Lennart Demes – https://ambientcg.com/a/Granite002A
@@ -2871,3 +2873,18 @@ express Statement of Purpose.
   fabric.melange: Jogging Melange – Poly Haven, by Rico Cilliers, colormass – https://polyhaven.com/a/jogging_melange
   fabric.boucle: Curly Teddy Natural – Poly Haven, by Rico Cilliers, colormass – https://polyhaven.com/a/curly_teddy_natural
   fabric.leather: Brown Leather – Poly Haven, by Rob Tuytel – https://polyhaven.com/a/brown_leather
+
+
+==============================================================================
+Material library – Oak floor "Champlain" (private photo) – Private photo – placeholder, to be replaced before a final product
+(no public page)
+==============================================================================
+
+--- tools/materials/materials.json – floor.oak-champlain
+
+floor.oak-champlain: Oak floor "Champlain" (private photo) – docs/boden.jpg, by Project owner
+
+A private photo of the project owner's own floor, taken for this app. It is a placeholder:
+it stands in for a licensed texture during development and is to be replaced before a
+final product. It is not public domain and not licensed to anyone else; all rights
+remain with the project owner. It ships only as the material library picture named above.
