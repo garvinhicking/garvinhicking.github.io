@@ -1,8 +1,9 @@
 Hausbau web app – third-party notices
 
-The web app contains the following third-party software. three.js is shipped as JavaScript;
-the others are compiled into hausbau.wasm (WebAssembly). Below are their complete licence
-and notice texts. The iOS/iPadOS and macOS apps contain no third-party software.
+The web app contains the following third-party software. three.js is shipped as JavaScript,
+the WebXR Input Profiles hand model as two glTF files (xr/hands/); the others are compiled
+into hausbau.wasm (WebAssembly). Below are their complete licence and notice texts. The
+iOS/iPadOS and macOS apps contain no third-party software.
 
 All apps (web, iOS/iPadOS, macOS) contain the material library's texture sets; they are in
 the public domain (CC0 1.0) and listed with their authors at the end – except the private
@@ -10,7 +11,7 @@ floor photo, a placeholder under its own notice (last section).
 
 
 ==============================================================================
-three.js (incl. OrbitControls) – 0.187.0
+three.js (incl. the add-ons OrbitControls, GLTFLoader, BufferGeometryUtils, SkeletonUtils, LineSegments2, LineSegmentsGeometry, LineMaterial) – 0.187.0
 https://github.com/mrdoob/three.js
 ==============================================================================
 
@@ -2713,6 +2714,36 @@ The original source code can be found at https://github.com/void-linux/musl-fts/
 
 1. Update the `MUSL_FTS_VERSION` variable in `./fts/update-musl-fts.sh`
 2. Run `./fts/update-musl-fts.sh`
+
+
+==============================================================================
+WebXR Input Profiles – generic-hand model (the XR session's hands, reshaped) – 1.0.20
+https://github.com/immersive-web/webxr-input-profiles
+==============================================================================
+
+--- https://raw.githubusercontent.com/immersive-web/webxr-input-profiles/c5356912d0c3bc43c6db8aa3926d8951a7716449/packages/assets/LICENSE.md
+
+MIT License
+
+Copyright (c) 2019 Amazon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including the next
+paragraph) shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ==============================================================================
