@@ -1,9 +1,10 @@
 Hausbau web app – third-party notices
 
-The web app contains the following third-party software. three.js is shipped as JavaScript,
-the WebXR Input Profiles hand model as two glTF files (xr/hands/); the others are compiled
-into hausbau.wasm (WebAssembly). Below are their complete licence and notice texts. The
-iOS/iPadOS and macOS apps contain no third-party software.
+The web app contains the following third-party software. three.js and the WebXR Input
+Profiles library are shipped as JavaScript, the WebXR Input Profiles controller models
+(vendor/webxr-input-profiles/) and hand model (xr/hands/) as glTF files; the others are
+compiled into hausbau.wasm (WebAssembly). Below are their complete licence and notice
+texts. The iOS/iPadOS and macOS apps contain no third-party software.
 
 All apps (web, iOS/iPadOS, macOS) contain the material library's texture sets; they are in
 the public domain (CC0 1.0) and listed with their authors at the end – except the private
@@ -38,6 +39,36 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+
+==============================================================================
+WebXR Input Profiles – motion-controllers 1.0.0 and the controller models meta-quest-touch-plus, oculus-touch-v3, generic-trigger-squeeze-thumbstick (assets 1.0.20) – 1.0.0
+https://github.com/immersive-web/webxr-input-profiles
+==============================================================================
+
+--- vendor/webxr-input-profiles/LICENSE
+
+MIT License
+
+Copyright (c) 2019 Amazon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including the next
+paragraph) shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ==============================================================================

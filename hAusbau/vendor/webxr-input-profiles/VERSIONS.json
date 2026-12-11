@@ -1,0 +1,12 @@
+{
+  "comment": "Written by tools/vendor_xr_profiles.py (D-307a).",
+  "packages": {
+    "@webxr-input-profiles/motion-controllers": "1.0.0",
+    "@webxr-input-profiles/assets": "1.0.20"
+  },
+  "profiles": [
+    "meta-quest-touch-plus",
+    "oculus-touch-v3",
+    "generic-trigger-squeeze-thumbstick"
+  ]
+}
