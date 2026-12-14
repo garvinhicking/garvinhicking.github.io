@@ -7,8 +7,8 @@ compiled into hausbau.wasm (WebAssembly). Below are their complete licence and n
 texts. The iOS/iPadOS and macOS apps contain no third-party software.
 
 All apps (web, iOS/iPadOS, macOS) contain the material library's texture sets; they are in
-the public domain (CC0 1.0) and listed with their authors at the end – except the private
-floor photo, a placeholder under its own notice (last section).
+the public domain (CC0 1.0) and listed with their authors at the end – except the two private
+floor pictures, placeholders under their own notice (last section).
 
 
 ==============================================================================
@@ -2938,15 +2938,27 @@ express Statement of Purpose.
 
 
 ==============================================================================
-Material library – Oak floor "Champlain" (private photo) – Private photo – placeholder, to be replaced before a final product
+Material library – Oak floor "Champlain" (private photo) and Oak floor "Richmond" (product picture) – placeholders, to be replaced before a final product
 (no public page)
 ==============================================================================
 
 --- tools/materials/materials.json – floor.oak-champlain
 
 floor.oak-champlain: Oak floor "Champlain" (private photo) – docs/boden.jpg, by Project owner
+Licence: Private photo – placeholder, to be replaced before a final product
 
 A private photo of the project owner's own floor, taken for this app. It is a placeholder:
 it stands in for a licensed texture during development and is to be replaced before a
 final product. It is not public domain and not licensed to anyone else; all rights
 remain with the project owner. It ships only as the material library picture named above.
+
+--- tools/materials/materials.json – floor.oak-richmond
+
+floor.oak-richmond: Oak floor "Richmond" (product picture) – assets/coretec-richmond.jpg, by Project owner
+Licence: Private picture – placeholder, to be replaced before a final product
+
+A product picture of the Coretec "Richmond" floor that the project owner gave for this app's
+living room. It is a placeholder: it stands in for a licensed texture during development and
+is to be replaced before a final product. It is not public domain and not licensed to anyone
+else; all rights remain with their holders. It ships only as the material library picture
+named above.
