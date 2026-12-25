@@ -11,12 +11,13 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Zoo – Tiere basteln</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐘%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-C20QIFkr.js"></script>
+    <script type="module" crossorigin src="./assets/index-BeIECxLs.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/qr-CdoErG3k.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-bqrK3feW.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-Dnq5Uqp-.css">
   </head>
   <body>
     <main id="stage" aria-label="3D-Ansicht des Tieres"></main>
+    <canvas id="flat" role="img" aria-label="Tier als flaches Profilbild" hidden></canvas>
     <canvas id="dust" aria-hidden="true" hidden></canvas>
     <div id="markers"></div>
 
@@ -62,6 +63,7 @@
       <div class="segments">
         <label><input type="radio" name="motion" value="stand" /><span>Stehend</span></label>
         <label><input type="radio" name="motion" value="walk" /><span>Gehend</span></label>
+        <label><input type="radio" name="motion" value="pause" /><span>Pause</span></label>
       </div>
     </fieldset>
 
