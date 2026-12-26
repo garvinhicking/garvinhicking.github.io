@@ -11,9 +11,9 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Zoo – Tiere basteln</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐘%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-fuWeRcMK.js"></script>
+    <script type="module" crossorigin src="./assets/index-B75Zkyzd.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/qr-B7IqBCdO.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BC9zUrGV.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-maCGF-bM.css">
   </head>
   <body>
     <main id="stage" aria-label="3D-Ansicht des Tieres"></main>
@@ -133,6 +133,8 @@
       <div id="skeleton-head">
         <h2 id="skeleton-name"></h2>
         <p id="skeleton-hint"></p>
+        <div id="fimo-tools" role="group" aria-label="Werkzeug zum Kneten" hidden></div>
+        <button id="fimo-size" hidden></button>
         <button id="skeleton-motion" class="motions-toggle" aria-expanded="false" aria-controls="motions" hidden>
           <i></i><small>Bewegung</small><strong></strong>
           <svg data-icon="fold"></svg>
@@ -145,6 +147,8 @@
         <button id="skeleton-undo" data-icon="undo">Rück&shy;gängig</button>
         <button id="skeleton-reset" data-icon="resetPoint">Punkt zurück&shy;setzen</button>
         <button id="skeleton-clear" data-icon="resetAll">Alles zurück&shy;setzen</button>
+        <button id="fimo-redo" data-icon="redo" hidden>Wieder&shy;holen</button>
+        <button id="fimo-flat" data-icon="clayFlat" hidden>Glatt machen</button>
         <button id="skeleton-touch" aria-pressed="false"></button>
         <button id="skeleton-try" aria-pressed="false"></button>
       </div>
