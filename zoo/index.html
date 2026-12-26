@@ -11,9 +11,9 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Zoo – Tiere basteln</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐘%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-CjAMehxg.js"></script>
+    <script type="module" crossorigin src="./assets/index-BtAVM7at.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/qr-CdoErG3k.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CuuQFh2v.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-C4DFzX-b.css">
   </head>
   <body>
     <main id="stage" aria-label="3D-Ansicht des Tieres"></main>
@@ -87,13 +87,14 @@
       <small id="build"></small>
     </section>
 
-    <fieldset id="motion" aria-label="Bewegung">
-      <div class="segments">
-        <label><input type="radio" name="motion" value="stand" /><span>Stehend</span></label>
-        <label><input type="radio" name="motion" value="walk" /><span>Gehend</span></label>
-        <label><input type="radio" name="motion" value="pause" /><span>Pause</span></label>
-      </div>
-    </fieldset>
+    <section id="motions" class="panel" aria-label="Bewegungen" hidden></section>
+    <div id="motion" role="group" aria-label="Bewegung">
+      <button id="motions-toggle" aria-expanded="false" aria-controls="motions">
+        <small>Bewegung</small><strong></strong>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg>
+      </button>
+      <button id="motion-pause">Pause</button>
+    </div>
 
     <section id="part" class="panel" aria-labelledby="part-name" hidden>
       <h2 id="part-name"></h2>
