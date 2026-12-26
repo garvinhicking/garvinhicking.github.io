@@ -1,0 +1,2 @@
+import{i as e}from"./qr-B7IqBCdO.js";var t=document.getElementById(`copy`).value;e(document.getElementById(`qr`),`Zoo Gerätetest
+${t}`).then(()=>{document.getElementById(`qr-section`).hidden=!1},console.warn);
