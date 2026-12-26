@@ -11,9 +11,9 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Zoo – Tiere basteln</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐘%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-BWNfH6T9.js"></script>
+    <script type="module" crossorigin src="./assets/index-DoTbARmZ.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/qr-B7IqBCdO.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CA7hW7yv.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-FIvtejbZ.css">
   </head>
   <body>
     <main id="stage" aria-label="3D-Ansicht des Tieres"></main>
@@ -100,7 +100,7 @@
         <ul id="kept-list" aria-labelledby="kept-title"></ul>
       </div>
     </section>
-    <section id="animals" class="panel" aria-label="Tiere" hidden></section>
+    <section id="animals" class="panel" aria-label="Tiere" hidden><button id="animals-all">Alle Modelle ansehen</button></section>
     <section id="parts" class="panel" aria-label="Körperteile" hidden></section>
     <section id="settings" class="panel" aria-label="Einstellungen" hidden>
       <fieldset>
@@ -194,6 +194,7 @@
         <h2 id="part-name"></h2>
         <div id="part-related" role="group" aria-label="Benachbarte Körperstellen"></div>
       </div>
+      <div id="part-groups" class="groups" role="group" aria-label="Tiergruppen"></div>
       <div id="part-options"></div>
       <div id="part-shape">
         <label class="size" id="size-length">
@@ -202,7 +203,7 @@
         <label class="size" id="size-width">
           <span></span><output></output><input type="range" min="50" max="170" step="5" />
         </label>
-        <button id="part-reset">Zurücksetzen</button>
+        <button id="part-reset">Zurück&shy;setzen</button>
         <button id="part-stance"></button>
         <button id="part-remove">Entfernen</button>
       </div>
