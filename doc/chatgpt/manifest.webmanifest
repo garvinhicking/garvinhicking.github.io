@@ -1,0 +1,16 @@
+{
+  "name": "Zahnzirkus – Deine Zahnarztpraxis",
+  "short_name": "Zahnzirkus",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ff6673",
+  "theme_color": "#ff6673",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
