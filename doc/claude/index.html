@@ -11,8 +11,8 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Dr. Wackelzahn</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 8c0-6 7-4 10-3 3-1 10-3 10 3 0 7-3 8-4 15-1 6-4 6-5-1h-2c-1 7-4 7-5 1C9 16 6 15 6 8z' fill='%23fff' stroke='%231d1033' stroke-width='2.5'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-JQMV7Xpx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D64VeAy0.css">
+    <script type="module" crossorigin src="./assets/index-CFGdSXwi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D7qypGJ4.css">
   </head>
   <body>
     <div id="stage"></div>
@@ -125,6 +125,7 @@
         </div>
         <div id="level" role="radiogroup" aria-label="Schwierigkeitsgrad" hidden>
           <span>Wie schwer?</span>
+          <button type="button" role="radio" data-level="simple" aria-checked="false"><b>Sehr leicht</b><span>Nur was du gerade brauchst</span></button>
           <button type="button" role="radio" data-level="easy" aria-checked="true"><b>Leicht</b><span>Das richtige Tablett kommt</span></button>
           <button type="button" role="radio" data-level="tricky" aria-checked="false"><b>Knifflig</b><span>Finde selbst heraus, was hilft</span></button>
         </div>
@@ -174,6 +175,10 @@
         <h3>Handversatz</h3>
         <p>Wo soll das Instrument arbeiten, damit dein Finger nichts verdeckt?</p>
         <div role="radiogroup" aria-label="Handversatz"></div>
+      </div>
+      <div class="group levels">
+        <h3>Wie schwer?</h3>
+        <div role="radiogroup" aria-label="Schwierigkeit"></div>
       </div>
       <div class="group aiming">
         <h3>Zielknopf</h3>
