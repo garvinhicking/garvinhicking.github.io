@@ -1,7 +1,7 @@
 {
-  "name": "Dr. Wackelzahn",
-  "short_name": "Wackelzahn",
-  "description": "Die verrückteste Praxis der Stadt",
+  "name": "Doktor Sloppy",
+  "short_name": "Doktor Sloppy",
+  "description": "Die verrückteste Klinik der Stadt",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
