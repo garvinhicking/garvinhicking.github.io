@@ -11,8 +11,8 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Dr. Wackelzahn</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 8c0-6 7-4 10-3 3-1 10-3 10 3 0 7-3 8-4 15-1 6-4 6-5-1h-2c-1 7-4 7-5 1C9 16 6 15 6 8z' fill='%23fff' stroke='%231d1033' stroke-width='2.5'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-DKIbtznD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D7qypGJ4.css">
+    <script type="module" crossorigin src="./assets/index-BaaUvfj7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-46mNaUMv.css">
   </head>
   <body>
     <div id="stage"></div>
@@ -90,6 +90,15 @@
             <path d="M32 112l22 8M30 146l22-2M210 108l-22 8M212 142l-22-2" stroke="#1d1033" stroke-width="12" stroke-linecap="round"/><path d="M32 112l22 8M30 146l22-2M210 108l-22 8M212 142l-22-2" stroke="#dfe6ff" stroke-width="5" stroke-linecap="round"/>
           </g>
         </svg>
+        <svg class="hospital" viewBox="0 0 240 260" aria-hidden="true" hidden>
+          <g class="tooth">
+            <path d="M22 246V104l44-8V24l104-10 6 74 46 10v148z" fill="#1d1033"/><path d="M34 235V114l44-8V35l82-8 6 71 44 9v128z" fill="#fff"/><path d="M34 235V114l14-3v124zM166 98l44 9v128h-18V112z" fill="#cfdcff"/>
+            <path d="M120 82L92 55C72 32 102 8 120 32c18-24 48 0 28 23z" fill="#1d1033"/><path d="M120 69L99 49c-13-15 8-32 21-10 13-22 34-5 21 10z" fill="#ff3d6e"/>
+            <path d="M46 132h20v24H46zM46 176h20v24H46zM178 128h20v24h-20zM178 172h20v24h-20z" fill="#57b8ff" stroke="#1d1033" stroke-width="7"/>
+            <g class="eyes"><ellipse cx="96" cy="124" rx="22" ry="27" fill="#1d1033"/><ellipse cx="96" cy="124" rx="16" ry="21" fill="#fff"/><circle cx="101" cy="129" r="8" fill="#1d1033"/><ellipse cx="146" cy="120" rx="25" ry="31" fill="#1d1033"/><ellipse cx="146" cy="120" rx="19" ry="25" fill="#fff"/><circle cx="141" cy="127" r="9" fill="#1d1033"/></g>
+            <path d="M84 246v-56c0-34 74-36 74 0v56z" fill="#1d1033"/><path d="M95 246v-54c0-20 52-22 52 0v54z" fill="#7d1540"/><path d="M104 246c0-22 34-22 34 0z" fill="#ff6f91"/>
+          </g>
+        </svg>
         <svg class="dentist" viewBox="0 0 240 260" aria-hidden="true">
           <g class="tooth">
             <path class="ink" d="M30 92C22 36 74 18 120 38c48-20 98-2 90 54-4 34-20 46-26 86-5 38-15 62-32 62-19 0-13-48-31-50-18 1-14 51-34 50-18-1-26-28-30-64C52 138 35 124 30 92z" />
@@ -109,6 +118,14 @@
       <h1><span>Dr.</span> Wackelzahn</h1>
       <p id="slogan">Die verrückteste Praxis der Stadt</p>
       <div id="menu">
+        <div id="place" role="radiogroup" aria-label="Wo spielt ihr?" hidden>
+          <button type="button" role="radio" data-place="hospital" aria-checked="true">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 37V15h8V4h16v11h8v22z" fill="#fff" stroke="#1d1033" stroke-width="3" stroke-linejoin="round"/><path d="M16 37v-8h8v8z" fill="#7b3ff2" stroke="#1d1033" stroke-width="2.4"/><path d="M8 20h3v4H8zM8 28h3v4H8zM29 20h3v4h-3zM29 28h3v4h-3z" fill="#57b8ff" stroke="#1d1033" stroke-width="1.6"/><path d="M20 23l-6-6c-4-5 3-10 6-5 3-5 10 0 6 5z" fill="#ff3d6e" stroke="#1d1033" stroke-width="2.2"/></svg><b>Krankenhaus</b>
+          </button>
+          <button type="button" role="radio" data-place="specialist" aria-checked="false" aria-expanded="false" aria-controls="profession">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 4v9c0 11 14 11 14 0V4M17 21v7c0 11 16 9 16-2" fill="none" stroke="#1d1033" stroke-width="7" stroke-linecap="round"/><path d="M10 4v9c0 11 14 11 14 0V4M17 21v7c0 11 16 9 16-2" fill="none" stroke="#1ad3b0" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="21" r="5.5" fill="#ffd21f" stroke="#1d1033" stroke-width="3"/></svg><b>Facharzt</b>
+          </button>
+        </div>
         <div id="profession" role="radiogroup" aria-label="Beruf" hidden>
           <span>Was bist du heute?</span>
           <button type="button" role="radio" data-profession="dentist" aria-checked="true">
