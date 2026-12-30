@@ -11,8 +11,8 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Doktor Sloppy</title>
     <link rel="icon" type="image/png" href="./icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-TWlbTC4n.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DGkK36Oj.css">
+    <script type="module" crossorigin src="./assets/index-DtpiS_lD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BKPSpwGz.css">
   </head>
   <body>
     <div id="stage"></div>
@@ -187,6 +187,7 @@
       </form>
       <button id="open-options" class="big" type="button">Optionen</button>
       <button id="open-puzzles" type="button" aria-label="Alle Puzzles" hidden><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z"/></svg></button>
+      <span id="offline" role="status"></span>
       <button id="build" type="button" aria-label="Was ist neu?"></button>
     </main>
     <section id="album" aria-label="Fotoalbum" hidden>
@@ -206,6 +207,7 @@
     </section>
     <section id="changes" aria-label="Was ist neu?" hidden>
       <header><h2>Was ist neu?</h2><button class="big close" type="button">Zurück</button></header>
+      <div class="fresh"><p role="status"></p><button class="big" type="button">Alles neu laden</button></div>
       <div class="rows"></div>
     </section>
     <section id="puzzles" aria-label="Alle Puzzles" hidden>
